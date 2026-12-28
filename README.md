@@ -1,6 +1,6 @@
 # Engineering skills
 
-Eleven skills and three roles for AI-assisted software work. Every file is Markdown. The package has no scripts, no installer and no network calls.
+Eleven skills and three roles for AI-assisted software work. Every file is Markdown. The package has no scripts and no installer. The `researcher` role can use web search if you allow it.
 
 - A **skill** is a short procedure for one task.
 - A **role** is a longer instruction for a type of work, with its rules.
@@ -8,9 +8,9 @@ Eleven skills and three roles for AI-assisted software work. Every file is Markd
 ## Before use
 
 - Get approval for the AI tool and for these files.
-- Read each file before you use it. The text was drafted with an AI assistant. No security team has approved it.
+- Read each file before you use it. The text was drafted and checked with an AI assistant. As of December 2026, no security team has reviewed or approved it, and it hasn't been tried in a work environment.
 - Company policy comes before anything in this package.
-- Use approved tools, accounts and data only. Keep credentials, personal data and confidential material out of prompts, except where policy clearly allows them.
+- Use approved tools, accounts and data only. Keep credentials, personal data and confidential material out of prompts, except where policy clearly allows them. Source code, configuration and logs can count as confidential too.
 - A human reviews and owns every change.
 - Some skills ask the AI tool to run tests or programs. Keep the tool's permission prompts switched on.
 
@@ -22,8 +22,8 @@ Eleven skills and three roles for AI-assisted software work. Every file is Markd
 | `test-first` | A failing test before the fix |
 | `root-cause` | Debugging back to the first fault |
 | `blast-radius` | Effects of a change outside its diff |
-| `code-review` | Review checklist with severity levels |
-| `simplify` | Smaller code with the same behavior |
+| `review-checklist` | Review checklist with severity levels |
+| `simplify-code` | Smaller code with the same behavior |
 | `verify-done` | Check of the real result before "done" |
 | `benchmark-check` | Check of a performance claim |
 | `code-comments` | Which comments to keep, rewrite or remove |
@@ -38,11 +38,13 @@ Eleven skills and three roles for AI-assisted software work. Every file is Markd
 | `security-reviewer` | Checklists for Python, containers, Linux and build pipelines. Reports only |
 | `researcher` | Technical questions with checked sources |
 
-A role's text can't enforce a limit. For `security-reviewer` and `researcher`, also limit the tools to reading in the settings of the AI tool. `researcher` needs web search as well, if policy allows it.
+`security-reviewer` and `researcher` come limited to reading and searching files. Check that your AI tool applies the `tools` entry. If policy allows web search, add `WebSearch, WebFetch` to `researcher`.
 
 ## Setup
 
 Start with one or two skills. Copy each skill as a whole folder, so that its license notice stays with it.
+
+Copy the files from the zip and commit them with the work identity. Don't bring along another repository's settings.
 
 ### Claude Code
 
@@ -51,7 +53,7 @@ Start with one or two skills. Copy each skill as a whole folder, so that its lic
 | Skills | `.claude/skills/NAME/SKILL.md` | `~/.claude/skills/NAME/SKILL.md` |
 | Roles | `.claude/agents/NAME.md` | `~/.claude/agents/NAME.md` |
 
-A role file without a `tools` entry gets every tool that the main session has. Add `tools: Read, Grep, Glob` to the front matter for a role that only reads.
+The `tools` entry in a role file lists the tools that the role can use. `developer` has no entry, so it gets every tool that the main session has.
 
 Documentation: [skills](https://code.claude.com/docs/en/skills), [subagents](https://code.claude.com/docs/en/sub-agents)
 
@@ -62,7 +64,7 @@ Documentation: [skills](https://code.claude.com/docs/en/skills), [subagents](htt
 | Skills | `.github/skills/NAME/SKILL.md` | `~/.copilot/skills/NAME/SKILL.md` |
 | Roles | `.github/agents/NAME.agent.md` | See the documentation of the editor |
 
-A role without a `tools` entry gets every available tool. Add `tools: ["read", "search"]` for a role that only reads.
+Copilot accepts the same `tools` entry: it treats `Read` as `read`, and `Grep` and `Glob` as `search`. `developer` has no entry, so it gets every available tool.
 
 Support differs per editor and version. An organization can also switch features off. Where skills aren't available, paste the text into the chat, or put the most important rules into `.github/copilot-instructions.md`.
 
@@ -82,7 +84,7 @@ The skills follow the [Agent Skills specification](https://agentskills.io/specif
 
 | Files | Origin | License |
 | --- | --- | --- |
-| `code-review`, the three roles, this file | Original | None set |
+| `review-checklist`, the three roles, this file | Original | None set |
 | The other ten skills | Adapted: rewritten from ideas and parts of [pstack](https://github.com/cursor/plugins/tree/main/pstack) 0.15.51 | MIT for the pstack parts. The notice is in `LICENSE.md` in each skill folder |
 
 No skill or role is a direct copy. The license notices are word for word.
@@ -90,6 +92,6 @@ No skill or role is a direct copy. The license notices are word for word.
 Ideas from other work, with no text taken:
 
 - The four document types in `technical-writing` come from [Diátaxis](https://diataxis.fr/) by Daniele Procida.
-- `benchmark-check` covers ground similar to Brendan Gregg's [benchmarking checklist](https://www.brendangregg.com/blog/2018-06-30/benchmarking-checklist.html).
+- `benchmark-check` covers the same topics as Brendan Gregg's [benchmarking checklist](https://www.brendangregg.com/blog/2018-06-30/benchmarking-checklist.html), through pstack.
 
 The original parts started as personal material. This package takes no position on who owns them. Personal material at work can raise questions of ownership, licensing and approval, so ask before using it.
