@@ -1,4 +1,4 @@
-# Engineering skills
+# Claude skills
 
 Eleven skills and three roles for AI-assisted software work. Every file is Markdown. The package has no scripts and no installer. The `researcher` role can use web search if you allow it.
 
@@ -84,7 +84,7 @@ The skills follow the [Agent Skills specification](https://agentskills.io/specif
 
 | Files | Origin | License |
 | --- | --- | --- |
-| `review-checklist`, the three roles, this file | Original | None set |
+| `review-checklist`, the three roles, this file | Original | MIT, in `LICENSE` |
 | The other ten skills | Adapted: rewritten from ideas and parts of [pstack](https://github.com/cursor/plugins/tree/main/pstack) 0.15.51 | MIT for the pstack parts. The notice is in `LICENSE.md` in each skill folder |
 
 No skill or role is a direct copy. The license notices are word for word.
@@ -94,4 +94,4 @@ Ideas from other work, with no text taken:
 - The four document types in `technical-writing` come from [Diátaxis](https://diataxis.fr/) by Daniele Procida.
 - `benchmark-check` covers the same topics as Brendan Gregg's [benchmarking checklist](https://www.brendangregg.com/blog/2018-06-30/benchmarking-checklist.html), through pstack.
 
-The package was made entirely outside work and contains no company material. The original parts started as personal material. This package takes no position on who owns them. Personal material at work can raise questions of ownership, licensing and approval, so ask before using it.
+The package was made entirely outside work and contains no company material. The original parts started as personal material. Personal material at work can raise questions of ownership, licensing and approval, so ask before using it.
