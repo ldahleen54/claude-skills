@@ -94,4 +94,4 @@ Ideas from other work, with no text taken:
 - The four document types in `technical-writing` come from [Diátaxis](https://diataxis.fr/) by Daniele Procida.
 - `benchmark-check` covers the same topics as Brendan Gregg's [benchmarking checklist](https://www.brendangregg.com/blog/2018-06-30/benchmarking-checklist.html), through pstack.
 
-The original parts started as personal material. This package takes no position on who owns them. Personal material at work can raise questions of ownership, licensing and approval, so ask before using it.
+The package was made entirely outside work and contains no company material. The original parts started as personal material. This package takes no position on who owns them. Personal material at work can raise questions of ownership, licensing and approval, so ask before using it.
