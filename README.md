@@ -1,6 +1,6 @@
 # Claude skills
 
-Eleven skills and three roles for AI-assisted software work. Every file is Markdown. The package has no scripts and no installer. The `researcher` role can use web search if you allow it.
+Sixteen skills and three roles for AI-assisted software work. Every file is Markdown. The package has no scripts and no installer. The `researcher` role can use web search if you allow it.
 
 - A **skill** is a short procedure for one task.
 - A **role** is a longer instruction for a type of work, with its rules.
@@ -19,6 +19,8 @@ Eleven skills and three roles for AI-assisted software work. Every file is Markd
 | Skill | Use |
 | --- | --- |
 | `understand-code` | How a part works, and why it was built that way |
+| `teach` | An explanation in plain words, one layer at a time |
+| `architect` | Two designs to compare before the code |
 | `test-first` | A failing test before the fix |
 | `root-cause` | Debugging back to the first fault |
 | `blast-radius` | Effects of a change outside its diff |
@@ -29,6 +31,9 @@ Eleven skills and three roles for AI-assisted software work. Every file is Markd
 | `code-comments` | Which comments to keep, rewrite or remove |
 | `plain-writing` | Short and concrete text |
 | `technical-writing` | Guides, runbooks, proposals, change descriptions |
+| `ketchup` | What changed since your last message, and what waits on you |
+| `what` | The last answer again, in plain words |
+| `in-your-own-words` | Your goal, said back to you before the work starts |
 
 ## Roles
 
@@ -85,7 +90,7 @@ The skills follow the [Agent Skills specification](https://agentskills.io/specif
 | Files | Origin | License |
 | --- | --- | --- |
 | `review-checklist`, the three roles, this file | Original | MIT, in `LICENSE` |
-| The other ten skills | Adapted: rewritten from ideas and parts of [pstack](https://github.com/cursor/plugins/tree/main/pstack) 0.15.51 | MIT for the pstack parts. The notice is in `LICENSE.md` in each skill folder |
+| The other fifteen skills | Adapted: rewritten from ideas and parts of [pstack](https://github.com/cursor/plugins/tree/main/pstack) 0.15.51 | MIT for the pstack parts. The notice is in `LICENSE.md` in each skill folder |
 
 No skill or role is a direct copy. The license notices are word for word.
 
